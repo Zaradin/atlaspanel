@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.py[oc]
+.venv/
+build/
+dist/
+wheels/
+*.egg-info
+
+# Node
+node_modules/
+.svelte-kit/
+dist/
+build/
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# SQLite
+*.db
+*.sqlite3
